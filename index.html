@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Assignment 7 - jQuery (Selectors, Effects, Animations)</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <link rel="stylesheet" href="design.css" />
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1 id="main-title">Assignment 7 - jQuery</h1>
+        <p class="subtitle">Selectors, Effects, DOM Manipulation, Animations</p>
+    </header>
+
+    <main>
+        
+        
+        <section id="part1">
+            <h2>Part 1 — Getting started</h2>
+            
+            <div class="card">
+                <h3>Task 0. Setup</h3>
+                <p>Open console to see: “jQuery is ready!”</p>
+            </div>
+            
+            <div class="card">
+                <h3>Task 1. Selectors & CSS</h3>
+                <p id="by-id">This text will be replaced by .text()</p>
+                <p class="by-class">Paragraph with class <code>by-class</code>.</p>
+                <button id="change-content">Change content & style</button>
+            </div>
+        </section>
+        
+        
+        <section id="part2">
+            <h2>Part 2 — jQuery Effects</h2>
+            <div class="card">
+                <h3>Task 2. Visibility Methods</h3>
+                <p id="vis-paragraph">I can be hidden or shown.</p>
+                <button id="hide-btn">Hide</button>
+                <button id="show-btn">Show</button>
+                <button id="toggle-btn">Toggle</button>
+            </div>
+            
+            <div class="card">
+                <h3>Task 3. Fade Methods</h3>
+                <img id="demo-img" src="images\mountain.jpg" alt="Sample" width="220">
+                <br>
+                <button id="fade-in">Fade In</button>
+                <button id="fade-out">Fade Out</button>
+                <button id="fade-toggle">Fade Toggle</button>
+            </div>
+            
+            <div class="card">
+                <h3>Task 4. Slide Methods</h3>
+                <div id="panel" class="panel">
+                    <h4>Collapsible Panel</h4>
+                    <p>This panel can slide up/down.</p>
+                </div>
+                <button id="slide-up">Slide Up</button>
+                <button id="slide-down">Slide Down</button>
+                <button id="slide-toggle">Slide Toggle</button>
+            </div>
+        </section>
+        
+        
+        <section id="part3">
+            <h2>Part 3 — DOM Manipulation</h2>
+            <div class="card">
+                <h3>Task 5. Add & Remove Elements</h3>
+                <ul id="item-list">
+                    <li>Item 1</li>
+                    <li>Item 2</li>
+                </ul>
+                <button id="add-item">Add Item</button>
+                <button id="remove-item">Remove Last Item</button>
+            </div>
+            
+            <div class="card">
+                <h3>Task 6. Modifying Attributes</h3>
+                <img id="attr-img" src="images\antarctica.avif" alt="Attr Image" width="180">
+                <br>
+                <button id="change-src">Change Image Source</button>
+                <br><br>
+                <a id="dyn-link" href="https://www.w3schools.com/" target="_blank">Go to w3schools.com</a>
+                <br>
+                <button id="change-href">Change Link HREF</button>
+            </div>
+            
+            <div class="card">
+                <h3>Task 7. Form Interaction</h3>
+                <form id="demo-form" onsubmit="return false;">
+                    <label>Name: <input id="name-input" type="text" placeholder="Type name"></label><br>
+                    <label>Email: <input id="email-input" type="email" placeholder="Type email"></label>
+                </form>
+                <div id="live-output">
+                    <p>Name (live): <span id="live-name"></span></p>
+                    <p>Email (live): <span id="live-email"></span></p>
+                </div>
+            </div>
+        </section>
+        
+        
+        <section id="part4">
+            <h2>Part 4 — Animations</h2>
+            <div class="card">
+                <h3>Task 8. Basic Animation</h3>
+                <div id="box" class="box"></div>
+                <button id="animate-size">Animate Size & Move</button>
+            </div>
+            
+            <div class="card">
+                <h3>Task 9. Sequential Animations</h3>
+                <div id="seq-box" class="box small"></div>
+                <button id="seq-animate">Run Sequential Animations</button>
+            </div>
+            
+            <div class="card">
+                <h3>Task 10. Combined Animation</h3>
+                <div id="combo-box" class="box small"></div>
+                <button id="combo-animate">Run Combined Animation</button>
+            </div>
+        </section>
+        
+        
+        <section id="part5">
+            <h2>Part 5 — Mini Project</h2>
+            <div class="card">
+                <h3>Task 11. Image Gallery</h3>
+                <div id="gallery">
+                    <div class="thumbs">
+                        <img class="thumb" src="images/thumb1.svg" data-large="images/sample-image1.svg" alt="t1">
+                        <img class="thumb" src="images/thumb2.svg" data-large="images/sample-image2.svg" alt="t2">
+                        <img class="thumb" src="images/thumb3.svg" data-large="images/sample-image3.svg" alt="t3">
+                    </div>
+                    <div id="large-preview">
+                        <img id="large-img" src="images/sample-image1.svg" alt="Large preview">
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <footer>
+            <p>Student: Serikkali Beknur — Group: SE-2425</p>
+        </footer>
+    
+    
+    </main>
+</body>
+</html>
